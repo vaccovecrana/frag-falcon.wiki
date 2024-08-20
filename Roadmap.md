@@ -1,0 +1,1 @@
+Things that people may find desirable, but where demand needs to be estimated.
