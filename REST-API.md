@@ -1,0 +1,1 @@
+Document most frequent API calls to manage VMs without the UI.
