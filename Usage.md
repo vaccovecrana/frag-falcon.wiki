@@ -1,0 +1,6 @@
+- Explain how the config JSON/Yaml structure maps to Firecracker's OpenAPI spec.
+- Explain Linux bridge networking setup (both static/DHCP based).
+- Explain how common VM tasks:
+  - Configure Docker image.
+  - Configure CPU/RAM.
+  - Configure drives.
