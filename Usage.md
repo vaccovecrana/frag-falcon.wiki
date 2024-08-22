@@ -1,3 +1,5 @@
+The following notes expand on the steps defined in the [Quick Start](https://github.com/vaccovecrana/frag-falcon?tab=readme-ov-file#quick-start) section of this repository.
+
 In order to create and manage micro VMs, `flc` extends the Firecracker [configuration format](https://github.com/firecracker-microvm/firecracker/blob/main/src/firecracker/swagger/firecracker.yaml).
 
 The JSON/Yaml shape of configuration data that `flc` can manage looks roughly like this:
