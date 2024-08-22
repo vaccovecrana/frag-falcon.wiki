@@ -103,8 +103,8 @@ network:
 rebuildInitRamFs: false
 ```
 
-- Explain Linux bridge networking setup (both static/DHCP based).
+- Explain Linux bridge networking setup (both static/DHCP based) and FF runtime environment variables for network configuration.
 - Explain how common VM tasks:
   - Configure Docker image.
   - Configure CPU/RAM.
-  - Configure drives.
+  - Configure drives (and the FF runtime environment variables needed to map disk images to VM rootfs paths).
